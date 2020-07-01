@@ -6,5 +6,12 @@ Consider the [current (June 2020) best Haskell version](https://benchmarksgame-t
 
 **Note 2.** The `par`/strategies magic I don't really understand but I think it could be worth trying `forkIO`: although we don't have a concurrent problem here — only a deterministic parallel one, so `par` is morally better — who knows about performance…
 
-**Note 3.** Changing `check (make d)` into `check $! make d` seem to improve performance a little bit. Requires more careful checking.
+**Note 3.** Changing `check (make d)` into `check $! make d` seem to improve performance a little bit. Requires more careful checking. Maybe using `citerion`.
+
+### TODO
+
+1. Add `criterion`.
+
+2. Try the mutable zipper idea from Note 2.
+
 
